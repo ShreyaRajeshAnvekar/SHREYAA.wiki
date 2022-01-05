@@ -4,7 +4,8 @@
 
  Address: Mangalwar peth , Dharwad
 
- Hobbies: Drawing, Painting
+ Hobbies: Drawing, Painting, Basketball, Badminton, Reading books. 
+
 
 | Name          |Roll no | Address               |
 |---------------|--------|-----------------------|
